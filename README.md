@@ -1,3 +1,5 @@
+![Logo](/resources/logo.png)
+
 # 📊 Analytical Employee Management
 
 ## 📌 Project Overview
