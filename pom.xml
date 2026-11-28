@@ -1,84 +1,301 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
-	<modelVersion>4.0.0</modelVersion>
-	<parent>
-		<groupId>org.springframework.boot</groupId>
-		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.3</version>
-		<relativePath/> <!-- lookup parent from repository -->
-	</parent>
-	<groupId>com.nit</groupId>
-	<artifactId>EmployeeManagement</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name>EmployeeManagement</name>
-	<description>EmployeeManagemnet project for Spring Boot</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
-	<properties>
-		<java.version>17</java.version>
-	</properties>
-	<dependencies>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-jdbc</artifactId>
-		</dependency>
 
-		<dependency>
-			<groupId>com.oracle.database.jdbc</groupId>
-			<artifactId>ojdbc11</artifactId>
-			<scope>runtime</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.projectlombok</groupId>
-			<artifactId>lombok</artifactId>
-			<optional>true</optional>
-		</dependency>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-jdbc-test</artifactId>
-			<scope>test</scope>
-		</dependency>
-	</dependencies>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Analytical Employee Management - A data-driven employee analytics project.">
+    <title>Analytical Employee Management</title>
 
-	<build>
-		<plugins>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-compiler-plugin</artifactId>
-				<configuration>
-					<annotationProcessorPaths>
-						<path>
-							<groupId>org.projectlombok</groupId>
-							<artifactId>lombok</artifactId>
-						</path>
-					</annotationProcessorPaths>
-				</configuration>
-			</plugin>
-			<plugin>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-maven-plugin</artifactId>
-				<configuration>
-					<excludes>
-						<exclude>
-							<groupId>org.projectlombok</groupId>
-							<artifactId>lombok</artifactId>
-						</exclude>
-					</excludes>
-				</configuration>
-			</plugin>
-		</plugins>
-	</build>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-</project>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #142d4e, #23649a);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 17px;
+            color: #dce8f5;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 28px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #1d5685;
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .feature-card {
+            background: #f0f6fc;
+            border-left: 4px solid #2876b8;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .feature-card h3 {
+            color: #205b8b;
+            margin-bottom: 8px;
+        }
+
+        .tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tech span {
+            background: #e4eff9;
+            color: #205b8b;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        pre {
+            background: #182637;
+            color: #d9e8f5;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 14px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+        }
+
+        a {
+            color: #2876b8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background: #142d4e;
+            color: #dce8f5;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📊 Analytical Employee Management</h1>
+        <p>
+            Transforming employee data into meaningful insights
+            through data analysis, visualization, and analytical thinking.
+        </p>
+    </header>
+
+    <main class="container">
+
+        <section>
+            <h2>📌 Project Overview</h2>
+            <p>
+                Analytical Employee Management is a data analytics project
+                designed to explore employee-related information and uncover
+                valuable workforce insights. It focuses on analyzing employee
+                demographics, salary distribution, departmental trends,
+                performance, and retention patterns.
+            </p>
+            <p>
+                The goal is to turn raw employee data into actionable insights
+                that support informed HR decisions and improve workforce
+                management.
+            </p>
+        </section>
+
+        <section>
+            <h2>🎯 Project Objectives</h2>
+            <ul>
+                <li>Analyze employee demographics and workforce distribution.</li>
+                <li>Explore salary trends across departments and job roles.</li>
+                <li>Identify employee performance patterns.</li>
+                <li>Understand employee satisfaction and retention trends.</li>
+                <li>Generate insights to support HR decision-making.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>✨ Key Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>👥 Employee Analysis</h3>
+                    <p>Explore employee demographics, roles, and organizational distribution.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>💰 Salary Analysis</h3>
+                    <p>Examine salary patterns and compensation across departments.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📈 Performance Insights</h3>
+                    <p>Explore employee performance indicators and workforce trends.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📊 Data Visualization</h3>
+                    <p>Present findings using charts, graphs, and visual summaries.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🛠️ Tools & Technologies</h2>
+            <div class="tech">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+                <span>Jupyter Notebook</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>📂 Project Structure</h2>
+            <pre><code>Analytical_Employee_Management/
+│
+├── data/
+│   └── employee_data.csv
+│
+├── notebooks/
+│   └── employee_analysis.ipynb
+│
+├── visualizations/
+│
+├── README.md
+└── requirements.txt</code></pre>
+        </section>
+
+        <section>
+            <h2>🚀 Getting Started</h2>
+            <p><strong>1. Clone the repository:</strong></p>
+            <pre><code>git clone https://github.com/your-username/Analytical_Employee_Management.git</code></pre>
+
+            <br>
+
+            <p><strong>2. Navigate to the project folder:</strong></p>
+            <pre><code>cd Analytical_Employee_Management</code></pre>
+
+            <br>
+
+            <p><strong>3. Install dependencies:</strong></p>
+            <pre><code>pip install -r requirements.txt</code></pre>
+
+            <br>
+
+            <p><strong>4. Launch Jupyter Notebook:</strong></p>
+            <pre><code>jupyter notebook</code></pre>
+        </section>
+
+        <section>
+            <h2>📈 Expected Outcomes</h2>
+            <ul>
+                <li>Better understanding of employee demographics.</li>
+                <li>Insights into salary and compensation patterns.</li>
+                <li>Identification of workforce trends.</li>
+                <li>Improved understanding of employee performance.</li>
+                <li>Data-driven recommendations for HR management.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🔮 Future Improvements</h2>
+            <ul>
+                <li>Build an interactive HR analytics dashboard.</li>
+                <li>Integrate SQL for advanced data analysis.</li>
+                <li>Implement employee attrition prediction.</li>
+                <li>Explore machine learning models.</li>
+                <li>Automate reporting and visualization.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>👤 Author</h2>
+            <p><strong>Your Name</strong></p>
+            <p>
+                GitHub:
+                <a href="https://github.com/your-username" target="_blank">
+                    Visit My GitHub Profile
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Analytical Employee Management | Built with Python & Data Analytics</p>
+        <p>⭐ Thanks for visiting this project!</p>
+    </footer>
+
+</body>
+</html>
